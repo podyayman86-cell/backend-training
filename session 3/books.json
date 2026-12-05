@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt & David Thomas",
+    "year": 1999
+  },
+  {
+    "id": 2,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "year": 2008
+  },
+  {
+    "id": 3,
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "year": 1965
+  },
+  {
+    "id": 4,
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "year": 2021
+  },
+  {
+    "id": 5,
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "year": 2011
+  },
+  {
+    "id": 6,
+    "title": "The Design of Everyday Things",
+    "author": "Don Norman",
+    "year": 1988
+  },
+  {
+    "id": 7,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "year": 2018
+  }
+]
