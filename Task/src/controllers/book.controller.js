@@ -53,7 +53,7 @@ exports.getOne =async (req, res, next) => {
   }
 };
 
-exports.updateAllBook = async (req, res, next) => {
+exports.updateBook = async (req, res, next) => {
   //TODO: Write your logic here.
   try {
     if(!req.body.title || !req.body.author || !req.body.year) {

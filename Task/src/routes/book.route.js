@@ -6,7 +6,7 @@ const controller = require("../controllers/book.controller");
 router.get("/", controller.getAll);
 router.get("/:id", controller.getOne);
 router.post("/", controller.createBook);
-router.put("/:id", controller.updateAllBook);
+router.put("/:id", controller.updateBook);
 router.patch("/:id", controller.updatepartialBook);
 router.delete("/:id", controller.deleteBook);
 
