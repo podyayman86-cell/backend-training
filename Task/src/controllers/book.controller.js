@@ -62,7 +62,7 @@ exports.updateBook = async (req, res, next) => {
         message: "Missing required fields: title, author, and year.",
       });
     }
-    const updatedBook = await service.updateAll(req.params.id, req.body);
+    const updatedBook = await service.update(req.params.id, req.body);
     if (!updatedBook) {
       return res.status(404).json({
         success: false,
